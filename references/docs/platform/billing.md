@@ -1,0 +1,181 @@
+> ## Documentation Index
+> Fetch the complete documentation index at: https://docs.bland.ai/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+# Billing & Plans
+
+> Understand how usage is billed, what plans are available, and where to manage your billing details.
+
+## Billing Overview
+
+Bland charges based on the actual resources consumed across voice, SMS, and other interaction types. Enterprise accounts may be eligible for custom pricing.
+
+***
+
+## Pricing Changes
+
+**Connected minute rates are now plan-based for all self-serve customers.**
+
+Previously, Bland plans only differed by usage limits. We're updating pricing to better reflect the value in each tier. Teams on higher plans benefit from lower per-minute rates along with higher limits, making it easier to scale confidently.
+
+### New Pricing Structure (Effective December 5th, 2025)
+
+| Plan      | Price | Connected Minute Rate | Transfer Time Rate |
+| --------- | ----- | --------------------- | ------------------ |
+| **Start** | Free  | \$0.14 / min          | \$0.05 / min       |
+| **Build** | \$299 | \$0.12 / min          | \$0.04 / min       |
+| **Scale** | \$499 | \$0.11 / min          | \$0.03 / min       |
+
+### Pricing Example
+
+Here's how billing works for a typical call:
+
+**Scenario:** A 10-minute call where the AI agent talks for 8 minutes, then transfers to a human for 2 minutes.
+
+| Plan      | Connected Time (10 min) | Transfer Time (2 min) | Total      |
+| --------- | ----------------------- | --------------------- | ---------- |
+| **Start** | 10 x \$0.14 = \$1.40    | 2 x \$0.05 = \$0.10   | **\$1.50** |
+| **Build** | 10 x \$0.12 = \$1.20    | 2 x \$0.04 = \$0.08   | **\$1.28** |
+| **Scale** | 10 x \$0.11 = \$1.10    | 2 x \$0.03 = \$0.06   | **\$1.16** |
+
+<Note>
+  Connected time is the full AI conversation duration of the call. Transfer time is billed additionally when the call is transferred to a human using Bland-provided numbers. BYOT (Bring Your Own Twilio) customers do not pay transfer fees. See [Bland Voice Billing](#bland-voice-billing) for more details.
+</Note>
+
+### Automatic Transition Credits
+
+To make this transition easier, every organization has received an automatic credit based on the last 30 days of usage. This credit reflects the difference between what you paid under the previous standard rate (\$0.09/min) and what the same usage would have cost under your new plan rate.
+
+**Example calculation (Start plan):**
+
+* Previous month spend: \$40.00 at \$0.09/min = 444.44 connected minutes
+* Same usage at new rate: 444.44 min x \$0.14/min = \$62.22
+* **Credit applied: \$22.22**
+
+This one-time credit has been automatically applied to your organization and will support your upcoming usage. Each organization's credit is calculated based on their own prior month of connected minutes.
+
+<Accordion title="Frequently Asked Questions">
+  <Accordion title="Why are you making this pricing change?">
+    Previously, all customers paid the same per-minute rate regardless of their plan tier. This change aligns pricing with the value each plan provides. Higher tiers now get better rates in addition to higher limits, creating a clearer upgrade path and fairer cost structure.
+  </Accordion>
+
+  <Accordion title="When did this take effect?">
+    The new plan-based pricing is now active as of December 5th, 2025.
+  </Accordion>
+
+  <Accordion title="How will this affect my current bill?">
+    Your bill impact depends on your current plan and usage:
+
+    * **Start plan users:** Connected minutes increase from \$0.09 to \$0.14/min
+    * **Build plan users:** Connected minutes increase from \$0.09 to \$0.12/min
+    * **Scale plan users:** Connected minutes increase from \$0.09 to \$0.11/min
+
+    Transfer rates also become plan-specific. Use the examples above to estimate your new costs.
+  </Accordion>
+
+  <Accordion title="How do I know if I should change plans?">
+    Review your usage patterns on the [billing dashboard](https://app.bland.ai/dashboard/pay). If you consistently use high volume, upgrading to Build or Scale will give you a lower per-minute rate and higher limits. Use the pricing examples above to estimate potential savings.
+  </Accordion>
+
+  <Accordion title="Did I receive any credits for this transition?">
+    Yes! Every organization received an automatic one-time credit based on the last 30 days of usage. This credit covers the difference between the old flat rate (\$0.09/min) and your current plan-based rate (if you are currently on a plan, your billing rate is updated to reflect it). The credit has already been applied to your account and will be automatically applied towards future usage.
+  </Accordion>
+
+  <Accordion title="What do I do if my usage is higher than the Scale plan?">
+    If your usage is higher than the Scale plan, we would love to talk to you about your needs and how an enterprise contract could help. Please contact us at [sales@bland.ai](mailto:sales@bland.ai).
+  </Accordion>
+
+  <Accordion title="Do Enterprise contracts get affected?">
+    Existing Enterprise contracts with custom pricing agreements are not affected by this change. Contact your account manager if you have questions about your specific agreement.
+  </Accordion>
+
+  <Accordion title="Are there any tips for keeping good visibility on my usage?">
+    Yes! Here are some ways to monitor and control your usage:
+
+    * Check your [billing dashboard](https://app.bland.ai/dashboard/pay) regularly to see real-time usage and spending
+    * Set up usage alerts if available in your dashboard to get notified when approaching credit limits
+    * Set up Alarms to monitor if call lengths begin to increase past a certain amount
+    * Monitor your daily/hourly caps. Hitting limits means calls get rejected rather than incurring unexpected charges
+  </Accordion>
+</Accordion>
+
+If you have other questions about the new pricing, please contact us at [hello@bland.ai](mailto:hello@bland.ai).
+
+## Plan Tiers
+
+Below are the current standard Bland usage plans. Custom enterprise agreements are available.
+
+| Plan           | Price      | Daily Cap   | Hourly Cap  | Concurrency | Voice Clones |
+| -------------- | ---------- | ----------- | ----------- | ----------- | ------------ |
+| **Start**      | Free       | 100 calls   | 100 calls   | 10 calls    | 1            |
+| **Build**      | \$299      | 2,000 calls | 1,000 calls | 50 calls    | 5            |
+| **Scale**      | \$499      | 5,000 calls | 1,000 calls | 100 calls   | 15           |
+| **Enterprise** | Contact Us | Unlimited   | Unlimited   | Unlimited   | Unlimited    |
+
+[Upgrade your plan](https://app.bland.ai/dashboard/pay)
+
+## Bland Voice Billing
+
+| Component            | Description                                                                          | Price                         |
+| -------------------- | ------------------------------------------------------------------------------------ | ----------------------------- |
+| **Call Time**        | Prorated to the exact second. Only active call time is counted.                      | Per minute rate based on plan |
+| **Transfer (BYOT)**  | Free when using your own Twilio number.                                              | \$0.00 / min                  |
+| **Transfer (Bland)** | Billed at a reduced rate when using Bland-provided numbers. Free for BYOT customers. | Per minute rate based on plan |
+| **Outbound Minimum** | Minimum charge per outbound call attempt using Bland's telephony.                    | \$0.015 / call                |
+| **Voicemail**        | Billed as part of standard call time.                                                | Per minute rate based on plan |
+| **Failed Calls**     | Minimum charge applies if using Bland's telephony.                                   | \$0.015 / call                |
+
+## Warm Transfer Billing
+
+| Component         | Description                                                    | Price                         |
+| ----------------- | -------------------------------------------------------------- | ----------------------------- |
+| **Proxy Agent**   | Charged for talk time while active.                            | Per minute rate based on plan |
+| **Primary Agent** | Billing stops once the agent disconnects.                      | Per minute rate based on plan |
+| **Merged Calls**  | Billed for transfer duration. This is free for BYOT customers. | Per minute rate based on plan |
+
+### Example Warm Transfer Billing Diagram
+
+<img src="https://mintcdn.com/blandai/nYWCgYphTKoGOyVW/tutorials/tutorials-assets/warm-transfer/wt_cost_diagram.jpg?fit=max&auto=format&n=nYWCgYphTKoGOyVW&q=85&s=4e336889dd8971660c5eb2ce3cbfce70" style={{ width: "100%", borderRadius: "0.5rem", marginTop: "1rem", marginBottom: "1rem" }} alt="Warm Transfer Billing Diagram" data-og-width="3038" width="3038" data-og-height="1316" height="1316" data-path="tutorials/tutorials-assets/warm-transfer/wt_cost_diagram.jpg" data-optimize="true" data-opv="3" srcset="https://mintcdn.com/blandai/nYWCgYphTKoGOyVW/tutorials/tutorials-assets/warm-transfer/wt_cost_diagram.jpg?w=280&fit=max&auto=format&n=nYWCgYphTKoGOyVW&q=85&s=f03bed196560329b1da4831503dcc1c9 280w, https://mintcdn.com/blandai/nYWCgYphTKoGOyVW/tutorials/tutorials-assets/warm-transfer/wt_cost_diagram.jpg?w=560&fit=max&auto=format&n=nYWCgYphTKoGOyVW&q=85&s=3989c019bdf4416ca55809609d3f02e5 560w, https://mintcdn.com/blandai/nYWCgYphTKoGOyVW/tutorials/tutorials-assets/warm-transfer/wt_cost_diagram.jpg?w=840&fit=max&auto=format&n=nYWCgYphTKoGOyVW&q=85&s=b4a9d7684e421ab0268d41ae05cd97db 840w, https://mintcdn.com/blandai/nYWCgYphTKoGOyVW/tutorials/tutorials-assets/warm-transfer/wt_cost_diagram.jpg?w=1100&fit=max&auto=format&n=nYWCgYphTKoGOyVW&q=85&s=080608d7031b89aa5f55d565801ffd23 1100w, https://mintcdn.com/blandai/nYWCgYphTKoGOyVW/tutorials/tutorials-assets/warm-transfer/wt_cost_diagram.jpg?w=1650&fit=max&auto=format&n=nYWCgYphTKoGOyVW&q=85&s=e27f452b96c388f2689cdb26f48206f2 1650w, https://mintcdn.com/blandai/nYWCgYphTKoGOyVW/tutorials/tutorials-assets/warm-transfer/wt_cost_diagram.jpg?w=2500&fit=max&auto=format&n=nYWCgYphTKoGOyVW&q=85&s=a8a546c328df25b5cd767b8a9dd79ebd 2500w" />
+
+Above is an example of a warm transfer duration and how it's billed. A warm transfer starts with the Bland agent speaking with the customer. When a transfer is needed, the agent initiates a second proxy agent call in the background. Depending on the warm transfer configuration, the customer either hears hold music or continues speaking with the Bland agent. That difference changes the billing rate while the customer waits for the proxy agent call to merge.
+
+Once the proxy agent call is created, it's billed at the per minute rate for your plan. After the calls merge, the time is billed at the transfer rate.
+
+Per the table above, transfer rate is free when using a BYOT number.
+
+***
+
+## SIP Billing
+
+Bland supports SIP connectivity for enterprise customers who wish to connect directly from their own telephony infrastructure or contact center platform.
+
+| Component                    | Description                                                                                                                                                  | Price                                        |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------- |
+| **SIP (Inbound / Outbound)** | Calls routed through Bland's SIP endpoints. Standard call rates apply; SIP cost is included.                                                                 | Per minute rate based on plan                |
+| **SIP (BYOT)**               | When using your own Twilio or SIP provider, all carrier fees are billed to your account. Bland still applies its standard call rate.                         | Per minute rate based on plan + carrier rate |
+| **SIP Termination Fee**      | Twilio charges Bland \$0.004 / min for SIP traffic that terminates on Bland infrastructure. This cost is currently absorbed by Bland and not passed through. | —                                            |
+
+### SIP Pricing Notes
+
+* SIP usage is billed the same as standard voice minutes, regardless of whether the call is made through PSTN or SIP.
+* When calls terminate on Bland's Twilio SIP infrastructure, Bland incurs a \$0.004 / min fee to Twilio for that call leg.
+* There is currently no discounted or specialized SIP rate; the SIP cost is treated as equivalent to standard call usage.
+* Future enterprise plans may include dedicated SIP pricing tiers depending on call volume and termination routing.
+
+***
+
+## SMS Billing
+
+| Type              | Rate               |
+| ----------------- | ------------------ |
+| SMS (in/outbound) | \$0.02 per message |
+
+Both incoming and outgoing messages are billed. Pricing is uniform unless otherwise agreed upon in an enterprise contract.
+
+## Credit Usage
+
+Your current credit balance, usage history, and purchase options are all visible on the billing dashboard:
+
+[Go to Billing Dashboard](https://app.bland.ai/dashboard/pay)
+
+***

@@ -1,0 +1,112 @@
+> ## Documentation Index
+> Fetch the complete documentation index at: https://docs.bland.ai/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+# Send SMS Message
+
+> Send an SMS message from an agent to a user. This creates or resumes a conversation and triggers processing workflows.
+
+<Info>
+  **Enterprise Feature** - SMS is only available on Enterprise plans. Contact your Bland representative for access.
+</Info>
+
+### Headers
+
+<ParamField header="authorization" type="string" required>
+  Your API key for authentication.
+</ParamField>
+
+### Body Parameters
+
+<ParamField body="user_number" type="string" required>
+  The E.164 formatted phone number of the user receiving the message.
+</ParamField>
+
+<ParamField body="agent_number" type="string" required>
+  The E.164 formatted phone number used to send the message (must belong to the authenticated account).
+</ParamField>
+
+<ParamField body="agent_message" type="string">
+  The content of the SMS message to send. If not passed in, this generates a response using the pathway/prompt the conversation has been setup with.
+</ParamField>
+
+<ParamField body="request_data" type="object" required={false}>
+  Optional metadata to associate with the conversation or message. Used for custom routing or analytics.
+</ParamField>
+
+<ParamField body="new_conversation" type="boolean" required={false}>
+  Allows you to create a new conversation, archiving the existing conversation and ignores existing sms messages.
+</ParamField>
+
+<ParamField body="pathway_id" type="string" required={false}>
+  ID of the pathway to use for generating the SMS response.
+</ParamField>
+
+<ParamField body="pathway_version" type="number" required={false}>
+  Version of the pathway to use.
+</ParamField>
+
+<ParamField body="start_node_id" type="string" required={false}>
+  ID of the specific node within the pathway to start from.
+</ParamField>
+
+<ParamField body="webhook" type="string" required={false}>
+  This overrides the webhook for the conversation, instead of using the webhook attached to the phone number.
+</ParamField>
+
+<ParamField body="channel" type="string" required={false}>
+  The channel to send the message on. Defaults to "sms".
+  Allowed values: "sms", "whatsapp".
+</ParamField>
+
+<ParamField body="content_sid" type="string" required={false}>
+  The Twilio SID of the content to send, usually in HXXXX format.
+</ParamField>
+
+<ParamField body="content_variables" type="object" required={false}>
+  The variables to send with the content.
+  Example:
+
+  ```json  theme={null}
+  {
+    "1": "John",
+    "2": "Smith", 
+    "3": "Premium Plan"
+  }
+  ```
+</ParamField>
+
+### Response
+
+<ResponseField name="data" type="object">
+  An object confirming the message was sent and referencing the triggered workflow.
+</ResponseField>
+
+<ResponseField name="data.message" type="string">
+  Confirmation text for the successful send.
+</ResponseField>
+
+<ResponseField name="data.conversation_id" type="string">
+  ID of the conversation that was created or resumed.
+</ResponseField>
+
+<ResponseField name="data.message_id" type="string">
+  ID of the message that was sent, if a single message was sent, to track message delivery and status.
+</ResponseField>
+
+<ResponseField name="errors" type="null|array">
+  `null` on success, or a list of error objects if the request failed.
+</ResponseField>
+
+<ResponseExample>
+  ```json Response theme={null}
+  {
+    "data": {
+      "message": "SMS sent successfully",
+      "conversation_id": "convo_abc123",
+      "workflow_id": "workflow_xyz789"
+    },
+    "errors": null
+  }
+  ```
+</ResponseExample>

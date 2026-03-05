@@ -1,0 +1,1510 @@
+{
+  "synced_at_utc": "2026-03-05T03:55:23+00:00",
+  "source_llms_url": "https://docs.bland.ai/llms.txt",
+  "document_count": 250,
+  "downloaded_count": 250,
+  "failed_count": 0,
+  "entries": [
+    {
+      "title": "Delete Block Rule",
+      "url": "https://docs.bland.ai/api-v1/delete/blocked-numbers-id.md",
+      "relpath": "api-v1/delete/blocked-numbers-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Guard Rail",
+      "url": "https://docs.bland.ai/api-v1/delete/guard-rails-id.md",
+      "relpath": "api-v1/delete/guard-rails-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Knowledge Base",
+      "url": "https://docs.bland.ai/api-v1/delete/knowledge-id.md",
+      "relpath": "api-v1/delete/knowledge-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Leave Organization",
+      "url": "https://docs.bland.ai/api-v1/delete/org_leave_self_memberships_id.md",
+      "relpath": "api-v1/delete/org_leave_self_memberships_id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Organization",
+      "url": "https://docs.bland.ai/api-v1/delete/orgs.md",
+      "relpath": "api-v1/delete/orgs.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Folder",
+      "url": "https://docs.bland.ai/api-v1/delete/pathway_folder.md",
+      "relpath": "api-v1/delete/pathway_folder.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Pathway Version",
+      "url": "https://docs.bland.ai/api-v1/delete/pathway_version.md",
+      "relpath": "api-v1/delete/pathway_version.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Persona",
+      "url": "https://docs.bland.ai/api-v1/delete/personas-id.md",
+      "relpath": "api-v1/delete/personas-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Messages from Conversation",
+      "url": "https://docs.bland.ai/api-v1/delete/sms-conversations-message.md",
+      "relpath": "api-v1/delete/sms-conversations-message.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Conversation",
+      "url": "https://docs.bland.ai/api-v1/delete/sms-conversations.md",
+      "relpath": "api-v1/delete/sms-conversations.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Custom Tool",
+      "url": "https://docs.bland.ai/api-v1/delete/tools-tool-id.md",
+      "relpath": "api-v1/delete/tools-tool-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Knowledge Base",
+      "url": "https://docs.bland.ai/api-v1/delete/vectors-id.md",
+      "relpath": "api-v1/delete/vectors-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete a Voice",
+      "url": "https://docs.bland.ai/api-v1/delete/voices-id.md",
+      "relpath": "api-v1/delete/voices-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Custom Component",
+      "url": "https://docs.bland.ai/api-v1/delete/widget-custom-components-id.md",
+      "relpath": "api-v1/delete/widget-custom-components-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Active Calls",
+      "url": "https://docs.bland.ai/api-v1/get/active.md",
+      "relpath": "api-v1/get/active.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Web Agents",
+      "url": "https://docs.bland.ai/api-v1/get/agents.md",
+      "relpath": "api-v1/get/agents.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get All Pathways Information",
+      "url": "https://docs.bland.ai/api-v1/get/all_pathway.md",
+      "relpath": "api-v1/get/all_pathway.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Audit Logs",
+      "url": "https://docs.bland.ai/api-v1/get/audit-logs.md",
+      "relpath": "api-v1/get/audit-logs.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Batch Logs",
+      "url": "https://docs.bland.ai/api-v1/get/batches-id-logs.md",
+      "relpath": "api-v1/get/batches-id-logs.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Batch",
+      "url": "https://docs.bland.ai/api-v1/get/batches-id.md",
+      "relpath": "api-v1/get/batches-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Batches",
+      "url": "https://docs.bland.ai/api-v1/get/batches.md",
+      "relpath": "api-v1/get/batches.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Block Rule",
+      "url": "https://docs.bland.ai/api-v1/get/blocked-numbers-id.md",
+      "relpath": "api-v1/get/blocked-numbers-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Block Rules",
+      "url": "https://docs.bland.ai/api-v1/get/blocked-numbers.md",
+      "relpath": "api-v1/get/blocked-numbers.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get corrected transcripts",
+      "url": "https://docs.bland.ai/api-v1/get/calls-corrected-transcript.md",
+      "relpath": "api-v1/get/calls-corrected-transcript.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Call Recording",
+      "url": "https://docs.bland.ai/api-v1/get/calls-id-recording.md",
+      "relpath": "api-v1/get/calls-id-recording.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Call Details",
+      "url": "https://docs.bland.ai/api-v1/get/calls-id.md",
+      "relpath": "api-v1/get/calls-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Calls",
+      "url": "https://docs.bland.ai/api-v1/get/calls.md",
+      "relpath": "api-v1/get/calls.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Citation Schema",
+      "url": "https://docs.bland.ai/api-v1/get/citation-schemas-id.md",
+      "relpath": "api-v1/get/citation-schemas-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Citation Schemas",
+      "url": "https://docs.bland.ai/api-v1/get/citation-schemas-list.md",
+      "relpath": "api-v1/get/citation-schemas-list.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Find Contact",
+      "url": "https://docs.bland.ai/api-v1/get/contacts-find.md",
+      "relpath": "api-v1/get/contacts-find.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Contact",
+      "url": "https://docs.bland.ai/api-v1/get/contacts-id.md",
+      "relpath": "api-v1/get/contacts-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Contacts",
+      "url": "https://docs.bland.ai/api-v1/get/contacts.md",
+      "relpath": "api-v1/get/contacts.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Custom Dialing Pool",
+      "url": "https://docs.bland.ai/api-v1/get/custom-dialing-pool.md",
+      "relpath": "api-v1/get/custom-dialing-pool.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Custom Dialing Pools",
+      "url": "https://docs.bland.ai/api-v1/get/custom-dialing-pools.md",
+      "relpath": "api-v1/get/custom-dialing-pools.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Event Stream",
+      "url": "https://docs.bland.ai/api-v1/get/event-stream.md",
+      "relpath": "api-v1/get/event-stream.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Pathways in Folder",
+      "url": "https://docs.bland.ai/api-v1/get/folder_pathways.md",
+      "relpath": "api-v1/get/folder_pathways.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Guard Rail",
+      "url": "https://docs.bland.ai/api-v1/get/guard-rails-id.md",
+      "relpath": "api-v1/get/guard-rails-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Guard Rails",
+      "url": "https://docs.bland.ai/api-v1/get/guard-rails.md",
+      "relpath": "api-v1/get/guard-rails.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Number Details",
+      "url": "https://docs.bland.ai/api-v1/get/inbound-number.md",
+      "relpath": "api-v1/get/inbound-number.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Numbers",
+      "url": "https://docs.bland.ai/api-v1/get/inbound.md",
+      "relpath": "api-v1/get/inbound.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Knowledge Base",
+      "url": "https://docs.bland.ai/api-v1/get/knowledge-id.md",
+      "relpath": "api-v1/get/knowledge-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Knowledge Bases",
+      "url": "https://docs.bland.ai/api-v1/get/knowledge.md",
+      "relpath": "api-v1/get/knowledge.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Account Details",
+      "url": "https://docs.bland.ai/api-v1/get/me.md",
+      "relpath": "api-v1/get/me.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Memory Changes",
+      "url": "https://docs.bland.ai/api-v1/get/memory-changes.md",
+      "relpath": "api-v1/get/memory-changes.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Contact Memory Messages",
+      "url": "https://docs.bland.ai/api-v1/get/memory-contact-id-messages.md",
+      "relpath": "api-v1/get/memory-contact-id-messages.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Contact Memory",
+      "url": "https://docs.bland.ai/api-v1/get/memory-contact-id.md",
+      "relpath": "api-v1/get/memory-contact-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Memory Context",
+      "url": "https://docs.bland.ai/api-v1/get/memory-context.md",
+      "relpath": "api-v1/get/memory-context.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Memory Details",
+      "url": "https://docs.bland.ai/api-v1/get/memory-memory-id.md",
+      "relpath": "api-v1/get/memory-memory-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List All Memories",
+      "url": "https://docs.bland.ai/api-v1/get/memory.md",
+      "relpath": "api-v1/get/memory.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Node Test Run",
+      "url": "https://docs.bland.ai/api-v1/get/node_test_run.md",
+      "relpath": "api-v1/get/node_test_run.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Organization Billing Information",
+      "url": "https://docs.bland.ai/api-v1/get/org_billing_information.md",
+      "relpath": "api-v1/get/org_billing_information.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Organization Billing Refill Information",
+      "url": "https://docs.bland.ai/api-v1/get/org_billing_refill_information.md",
+      "relpath": "api-v1/get/org_billing_refill_information.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Organization's Current Service Version",
+      "url": "https://docs.bland.ai/api-v1/get/org_current_version.md",
+      "relpath": "api-v1/get/org_current_version.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get User Organization Memberships",
+      "url": "https://docs.bland.ai/api-v1/get/org_list_self_memberships.md",
+      "relpath": "api-v1/get/org_list_self_memberships.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Organization's Service Versions",
+      "url": "https://docs.bland.ai/api-v1/get/org_list_versions.md",
+      "relpath": "api-v1/get/org_list_versions.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Organization Members",
+      "url": "https://docs.bland.ai/api-v1/get/org_members.md",
+      "relpath": "api-v1/get/org_members.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Organization",
+      "url": "https://docs.bland.ai/api-v1/get/orgs.md",
+      "relpath": "api-v1/get/orgs.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Pathway Chat",
+      "url": "https://docs.bland.ai/api-v1/get/pathway-chat.md",
+      "relpath": "api-v1/get/pathway-chat.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Pathway Session Token",
+      "url": "https://docs.bland.ai/api-v1/get/pathway-session.md",
+      "relpath": "api-v1/get/pathway-session.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Single Pathway Information",
+      "url": "https://docs.bland.ai/api-v1/get/pathway.md",
+      "relpath": "api-v1/get/pathway.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get All Folders",
+      "url": "https://docs.bland.ai/api-v1/get/pathway_folders.md",
+      "relpath": "api-v1/get/pathway_folders.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Specific Pathway Version",
+      "url": "https://docs.bland.ai/api-v1/get/pathway_version.md",
+      "relpath": "api-v1/get/pathway_version.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Pathway Versions",
+      "url": "https://docs.bland.ai/api-v1/get/pathway_versions.md",
+      "relpath": "api-v1/get/pathway_versions.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Specific Persona Version",
+      "url": "https://docs.bland.ai/api-v1/get/personas-id-versions-version-id.md",
+      "relpath": "api-v1/get/personas-id-versions-version-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Persona Versions",
+      "url": "https://docs.bland.ai/api-v1/get/personas-id-versions.md",
+      "relpath": "api-v1/get/personas-id-versions.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Persona",
+      "url": "https://docs.bland.ai/api-v1/get/personas-id.md",
+      "relpath": "api-v1/get/personas-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Personas",
+      "url": "https://docs.bland.ai/api-v1/get/personas.md",
+      "relpath": "api-v1/get/personas.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Post Call Webhook",
+      "url": "https://docs.bland.ai/api-v1/get/postcall-webhooks-get.md",
+      "relpath": "api-v1/get/postcall-webhooks-get.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Prompt Details",
+      "url": "https://docs.bland.ai/api-v1/get/prompts-id.md",
+      "relpath": "api-v1/get/prompts-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Prompts",
+      "url": "https://docs.bland.ai/api-v1/get/prompts.md",
+      "relpath": "api-v1/get/prompts.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Conversation by ID",
+      "url": "https://docs.bland.ai/api-v1/get/sms-conversations-id.md",
+      "relpath": "api-v1/get/sms-conversations-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Conversations",
+      "url": "https://docs.bland.ai/api-v1/get/sms-conversations.md",
+      "relpath": "api-v1/get/sms-conversations.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List SMS Numbers",
+      "url": "https://docs.bland.ai/api-v1/get/sms-numbers.md",
+      "relpath": "api-v1/get/sms-numbers.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Custom Tool Details",
+      "url": "https://docs.bland.ai/api-v1/get/tools-tool-id.md",
+      "relpath": "api-v1/get/tools-tool-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Custom Tools",
+      "url": "https://docs.bland.ai/api-v1/get/tools.md",
+      "relpath": "api-v1/get/tools.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Knowledge Base Details",
+      "url": "https://docs.bland.ai/api-v1/get/vectors-id.md",
+      "relpath": "api-v1/get/vectors-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Knowledge Bases",
+      "url": "https://docs.bland.ai/api-v1/get/vectors.md",
+      "relpath": "api-v1/get/vectors.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Voice Details",
+      "url": "https://docs.bland.ai/api-v1/get/voices-id.md",
+      "relpath": "api-v1/get/voices-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Voices",
+      "url": "https://docs.bland.ai/api-v1/get/voices.md",
+      "relpath": "api-v1/get/voices.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Custom Components",
+      "url": "https://docs.bland.ai/api-v1/get/widget-custom-components.md",
+      "relpath": "api-v1/get/widget-custom-components.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Widget Threads",
+      "url": "https://docs.bland.ai/api-v1/get/widget-id-threads.md",
+      "relpath": "api-v1/get/widget-id-threads.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get Widget by ID",
+      "url": "https://docs.bland.ai/api-v1/get/widget-id.md",
+      "relpath": "api-v1/get/widget-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "List Widgets",
+      "url": "https://docs.bland.ai/api-v1/get/widgets.md",
+      "relpath": "api-v1/get/widgets.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Citation Schema",
+      "url": "https://docs.bland.ai/api-v1/patch/citation-schemas.md",
+      "relpath": "api-v1/patch/citation-schemas.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Contact",
+      "url": "https://docs.bland.ai/api-v1/patch/contacts-id.md",
+      "relpath": "api-v1/patch/contacts-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Guard Rail",
+      "url": "https://docs.bland.ai/api-v1/patch/guard-rails-id.md",
+      "relpath": "api-v1/patch/guard-rails-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Contact Memory Facts",
+      "url": "https://docs.bland.ai/api-v1/patch/memory-contact-id-facts.md",
+      "relpath": "api-v1/patch/memory-contact-id-facts.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Contact Memory Summary",
+      "url": "https://docs.bland.ai/api-v1/patch/memory-contact-id-summary.md",
+      "relpath": "api-v1/patch/memory-contact-id-summary.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Organization Member Permissions",
+      "url": "https://docs.bland.ai/api-v1/patch/org_member_permissions.md",
+      "relpath": "api-v1/patch/org_member_permissions.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Organization Members",
+      "url": "https://docs.bland.ai/api-v1/patch/org_members.md",
+      "relpath": "api-v1/patch/org_members.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Organization Properties",
+      "url": "https://docs.bland.ai/api-v1/patch/org_properties.md",
+      "relpath": "api-v1/patch/org_properties.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Organization's Service Version",
+      "url": "https://docs.bland.ai/api-v1/patch/org_version.md",
+      "relpath": "api-v1/patch/org_version.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Persona",
+      "url": "https://docs.bland.ai/api-v1/patch/personas-id.md",
+      "relpath": "api-v1/patch/personas-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update SMS Conversation",
+      "url": "https://docs.bland.ai/api-v1/patch/sms-conversations-id.md",
+      "relpath": "api-v1/patch/sms-conversations-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Knowledge Base",
+      "url": "https://docs.bland.ai/api-v1/patch/vectors-id.md",
+      "relpath": "api-v1/patch/vectors-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Rename a Voice",
+      "url": "https://docs.bland.ai/api-v1/patch/voices-id.md",
+      "relpath": "api-v1/patch/voices-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Custom Component",
+      "url": "https://docs.bland.ai/api-v1/patch/widget-custom-components-id.md",
+      "relpath": "api-v1/patch/widget-custom-components-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Widget",
+      "url": "https://docs.bland.ai/api-v1/patch/widget-id.md",
+      "relpath": "api-v1/patch/widget-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Encrypted Key",
+      "url": "https://docs.bland.ai/api-v1/post/accounts-delete.md",
+      "relpath": "api-v1/post/accounts-delete.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Encrypted Key",
+      "url": "https://docs.bland.ai/api-v1/post/accounts.md",
+      "relpath": "api-v1/post/accounts.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Authorize a Web Agent Call",
+      "url": "https://docs.bland.ai/api-v1/post/agents-id-authorize.md",
+      "relpath": "api-v1/post/agents-id-authorize.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Web Agent",
+      "url": "https://docs.bland.ai/api-v1/post/agents-id-delete.md",
+      "relpath": "api-v1/post/agents-id-delete.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Web Agent Settings",
+      "url": "https://docs.bland.ai/api-v1/post/agents-id.md",
+      "relpath": "api-v1/post/agents-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create a Web Agent",
+      "url": "https://docs.bland.ai/api-v1/post/agents.md",
+      "relpath": "api-v1/post/agents.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Stop Batch",
+      "url": "https://docs.bland.ai/api-v1/post/batches-id-stop.md",
+      "relpath": "api-v1/post/batches-id-stop.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Batch",
+      "url": "https://docs.bland.ai/api-v1/post/batches.md",
+      "relpath": "api-v1/post/batches.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Edit Block Rule",
+      "url": "https://docs.bland.ai/api-v1/post/blocked-numbers-id-edit.md",
+      "relpath": "api-v1/post/blocked-numbers-id-edit.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Block Rules",
+      "url": "https://docs.bland.ai/api-v1/post/blocked-numbers.md",
+      "relpath": "api-v1/post/blocked-numbers.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Stop All Active Calls",
+      "url": "https://docs.bland.ai/api-v1/post/calls-active-stop.md",
+      "relpath": "api-v1/post/calls-active-stop.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Analyze Call with AI",
+      "url": "https://docs.bland.ai/api-v1/post/calls-id-analyze.md",
+      "relpath": "api-v1/post/calls-id-analyze.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Listen to Active Call",
+      "url": "https://docs.bland.ai/api-v1/post/calls-id-listen.md",
+      "relpath": "api-v1/post/calls-id-listen.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Stop Active Call",
+      "url": "https://docs.bland.ai/api-v1/post/calls-id-stop.md",
+      "relpath": "api-v1/post/calls-id-stop.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Send Call using Pathways (Simple)",
+      "url": "https://docs.bland.ai/api-v1/post/calls-simple-pathway.md",
+      "relpath": "api-v1/post/calls-simple-pathway.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Send Call With Task (Simple)",
+      "url": "https://docs.bland.ai/api-v1/post/calls-simple.md",
+      "relpath": "api-v1/post/calls-simple.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Send Call",
+      "url": "https://docs.bland.ai/api-v1/post/calls.md",
+      "relpath": "api-v1/post/calls.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Backfill Citation Schema",
+      "url": "https://docs.bland.ai/api-v1/post/citation-schemas-backfill.md",
+      "relpath": "api-v1/post/citation-schemas-backfill.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Citation Schema",
+      "url": "https://docs.bland.ai/api-v1/post/citation-schemas.md",
+      "relpath": "api-v1/post/citation-schemas.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Clone",
+      "url": "https://docs.bland.ai/api-v1/post/clone.md",
+      "relpath": "api-v1/post/clone.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Merge Contacts",
+      "url": "https://docs.bland.ai/api-v1/post/contacts-merge.md",
+      "relpath": "api-v1/post/contacts-merge.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Resolve Contact",
+      "url": "https://docs.bland.ai/api-v1/post/contacts-resolve.md",
+      "relpath": "api-v1/post/contacts-resolve.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Folder",
+      "url": "https://docs.bland.ai/api-v1/post/create_pathway_folder.md",
+      "relpath": "api-v1/post/create_pathway_folder.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Pathway Version",
+      "url": "https://docs.bland.ai/api-v1/post/create_pathway_version.md",
+      "relpath": "api-v1/post/create_pathway_version.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Custom Dialing Pool",
+      "url": "https://docs.bland.ai/api-v1/post/custom-dialing-pool-update.md",
+      "relpath": "api-v1/post/custom-dialing-pool-update.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Custom Dialing Pool",
+      "url": "https://docs.bland.ai/api-v1/post/custom-dialing-pools.md",
+      "relpath": "api-v1/post/custom-dialing-pools.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Pathway",
+      "url": "https://docs.bland.ai/api-v1/post/delete_pathway.md",
+      "relpath": "api-v1/post/delete_pathway.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Guard Rail",
+      "url": "https://docs.bland.ai/api-v1/post/guard-rails.md",
+      "relpath": "api-v1/post/guard-rails.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Upload Inbound Phone Numbers",
+      "url": "https://docs.bland.ai/api-v1/post/inbound-insert.md",
+      "relpath": "api-v1/post/inbound-insert.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Inbound Phone Number",
+      "url": "https://docs.bland.ai/api-v1/post/inbound-number-delete.md",
+      "relpath": "api-v1/post/inbound-number-delete.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Inbound Number Details",
+      "url": "https://docs.bland.ai/api-v1/post/inbound-number-update.md",
+      "relpath": "api-v1/post/inbound-number-update.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Purchase Phone Number",
+      "url": "https://docs.bland.ai/api-v1/post/inbound-purchase.md",
+      "relpath": "api-v1/post/inbound-purchase.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Inbound Session",
+      "url": "https://docs.bland.ai/api-v1/post/inbound-session.md",
+      "relpath": "api-v1/post/inbound-session.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Chat with Knowledge Base",
+      "url": "https://docs.bland.ai/api-v1/post/knowledge-chat.md",
+      "relpath": "api-v1/post/knowledge-chat.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Discover Sitemap URLs",
+      "url": "https://docs.bland.ai/api-v1/post/knowledge-crawl.md",
+      "relpath": "api-v1/post/knowledge-crawl.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Upload File",
+      "url": "https://docs.bland.ai/api-v1/post/knowledge-learn-file.md",
+      "relpath": "api-v1/post/knowledge-learn-file.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Upload Text",
+      "url": "https://docs.bland.ai/api-v1/post/knowledge-learn-text.md",
+      "relpath": "api-v1/post/knowledge-learn-text.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Scrape Websites",
+      "url": "https://docs.bland.ai/api-v1/post/knowledge-learn-web.md",
+      "relpath": "api-v1/post/knowledge-learn-web.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Contact Memory",
+      "url": "https://docs.bland.ai/api-v1/post/memory-contact.md",
+      "relpath": "api-v1/post/memory-contact.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Memory",
+      "url": "https://docs.bland.ai/api-v1/post/memory-create.md",
+      "relpath": "api-v1/post/memory-create.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Enable or Disable Memory",
+      "url": "https://docs.bland.ai/api-v1/post/memory-enable.md",
+      "relpath": "api-v1/post/memory-enable.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Add Call to Memory",
+      "url": "https://docs.bland.ai/api-v1/post/memory-memory-id-add-call.md",
+      "relpath": "api-v1/post/memory-memory-id-add-call.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Add User to Memory",
+      "url": "https://docs.bland.ai/api-v1/post/memory-memory-id-add-user.md",
+      "relpath": "api-v1/post/memory-memory-id-add-user.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Remove Call from Memory",
+      "url": "https://docs.bland.ai/api-v1/post/memory-memory-id-call-call-id-delete.md",
+      "relpath": "api-v1/post/memory-memory-id-call-call-id-delete.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Delete Memory",
+      "url": "https://docs.bland.ai/api-v1/post/memory-memory-id-delete.md",
+      "relpath": "api-v1/post/memory-memory-id-delete.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Memory",
+      "url": "https://docs.bland.ai/api-v1/post/memory-memory-id-update.md",
+      "relpath": "api-v1/post/memory-memory-id-update.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Remove User from Memory",
+      "url": "https://docs.bland.ai/api-v1/post/memory-memory-id-user-delete.md",
+      "relpath": "api-v1/post/memory-memory-id-user-delete.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Search User Calls in Memory",
+      "url": "https://docs.bland.ai/api-v1/post/memory-memory-id-user-search.md",
+      "relpath": "api-v1/post/memory-memory-id-user-search.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update User Memory Data",
+      "url": "https://docs.bland.ai/api-v1/post/memory-memory-id-user-update.md",
+      "relpath": "api-v1/post/memory-memory-id-user-update.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Get User Memory Details",
+      "url": "https://docs.bland.ai/api-v1/post/memory-memory-id-user.md",
+      "relpath": "api-v1/post/memory-memory-id-user.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Reset Memory",
+      "url": "https://docs.bland.ai/api-v1/post/memory-reset.md",
+      "relpath": "api-v1/post/memory-reset.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Move Pathway",
+      "url": "https://docs.bland.ai/api-v1/post/move-pathway-folder.md",
+      "relpath": "api-v1/post/move-pathway-folder.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Invoke Node Test Run",
+      "url": "https://docs.bland.ai/api-v1/post/node_test_invoke.md",
+      "relpath": "api-v1/post/node_test_invoke.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Organization",
+      "url": "https://docs.bland.ai/api-v1/post/orgs.md",
+      "relpath": "api-v1/post/orgs.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Pathway Chat",
+      "url": "https://docs.bland.ai/api-v1/post/pathway-chat-create.md",
+      "relpath": "api-v1/post/pathway-chat-create.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Pathway Chat",
+      "url": "https://docs.bland.ai/api-v1/post/pathway-chat.md",
+      "relpath": "api-v1/post/pathway-chat.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Promote Pathway Version",
+      "url": "https://docs.bland.ai/api-v1/post/pathway-promote.md",
+      "relpath": "api-v1/post/pathway-promote.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Pathway",
+      "url": "https://docs.bland.ai/api-v1/post/pathways.md",
+      "relpath": "api-v1/post/pathways.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Promote Persona Version",
+      "url": "https://docs.bland.ai/api-v1/post/personas-id-versions-promote.md",
+      "relpath": "api-v1/post/personas-id-versions-promote.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Persona",
+      "url": "https://docs.bland.ai/api-v1/post/personas.md",
+      "relpath": "api-v1/post/personas.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Post Call Webhook",
+      "url": "https://docs.bland.ai/api-v1/post/postcall-webhooks-create.md",
+      "relpath": "api-v1/post/postcall-webhooks-create.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Resend Post Call Webhook",
+      "url": "https://docs.bland.ai/api-v1/post/postcall-webhooks-resend.md",
+      "relpath": "api-v1/post/postcall-webhooks-resend.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Prompt",
+      "url": "https://docs.bland.ai/api-v1/post/prompts.md",
+      "relpath": "api-v1/post/prompts.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "SMS Conversation Analysis",
+      "url": "https://docs.bland.ai/api-v1/post/sms-analyze.md",
+      "relpath": "api-v1/post/sms-analyze.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create SMS Conversation",
+      "url": "https://docs.bland.ai/api-v1/post/sms-create.md",
+      "relpath": "api-v1/post/sms-create.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Send SMS Message",
+      "url": "https://docs.bland.ai/api-v1/post/sms-send.md",
+      "relpath": "api-v1/post/sms-send.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update SMS Configuration",
+      "url": "https://docs.bland.ai/api-v1/post/sms-update.md",
+      "relpath": "api-v1/post/sms-update.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Speak",
+      "url": "https://docs.bland.ai/api-v1/post/speak.md",
+      "relpath": "api-v1/post/speak.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Custom Tool",
+      "url": "https://docs.bland.ai/api-v1/post/tools-tool-id.md",
+      "relpath": "api-v1/post/tools-tool-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create a Custom Tool",
+      "url": "https://docs.bland.ai/api-v1/post/tools.md",
+      "relpath": "api-v1/post/tools.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Pathway Version",
+      "url": "https://docs.bland.ai/api-v1/post/update-pathway-version.md",
+      "relpath": "api-v1/post/update-pathway-version.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Folder",
+      "url": "https://docs.bland.ai/api-v1/post/update_pathway_folder.md",
+      "relpath": "api-v1/post/update_pathway_folder.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Pathway",
+      "url": "https://docs.bland.ai/api-v1/post/update_pathways.md",
+      "relpath": "api-v1/post/update_pathways.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Upload Media",
+      "url": "https://docs.bland.ai/api-v1/post/upload-media.md",
+      "relpath": "api-v1/post/upload-media.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Upload Text",
+      "url": "https://docs.bland.ai/api-v1/post/upload-text.md",
+      "relpath": "api-v1/post/upload-text.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create a Knowledge Base",
+      "url": "https://docs.bland.ai/api-v1/post/vectors.md",
+      "relpath": "api-v1/post/vectors.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Generate Audio Sample",
+      "url": "https://docs.bland.ai/api-v1/post/voices-id-sample.md",
+      "relpath": "api-v1/post/voices-id-sample.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Custom Component",
+      "url": "https://docs.bland.ai/api-v1/post/widget-custom-components.md",
+      "relpath": "api-v1/post/widget-custom-components.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Send Live Agent Message",
+      "url": "https://docs.bland.ai/api-v1/post/widget-thread-webhook.md",
+      "relpath": "api-v1/post/widget-thread-webhook.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Create Widget",
+      "url": "https://docs.bland.ai/api-v1/post/widget.md",
+      "relpath": "api-v1/post/widget.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "Update Knowledge Base",
+      "url": "https://docs.bland.ai/api-v1/put/knowledge-id.md",
+      "relpath": "api-v1/put/knowledge-id.md",
+      "category": "api-v1"
+    },
+    {
+      "title": "January 5, 2026",
+      "url": "https://docs.bland.ai/changelog/01_05_2026.md",
+      "relpath": "changelog/01_05_2026.md",
+      "category": "changelog"
+    },
+    {
+      "title": "January 12, 2026",
+      "url": "https://docs.bland.ai/changelog/01_12_2026.md",
+      "relpath": "changelog/01_12_2026.md",
+      "category": "changelog"
+    },
+    {
+      "title": "January 20, 2026",
+      "url": "https://docs.bland.ai/changelog/01_20_2026.md",
+      "relpath": "changelog/01_20_2026.md",
+      "category": "changelog"
+    },
+    {
+      "title": "February 2, 2026",
+      "url": "https://docs.bland.ai/changelog/02_02_2026.md",
+      "relpath": "changelog/02_02_2026.md",
+      "category": "changelog"
+    },
+    {
+      "title": "February 9, 2026",
+      "url": "https://docs.bland.ai/changelog/02_09_2026.md",
+      "relpath": "changelog/02_09_2026.md",
+      "category": "changelog"
+    },
+    {
+      "title": "February 16, 2026",
+      "url": "https://docs.bland.ai/changelog/02_16_2026.md",
+      "relpath": "changelog/02_16_2026.md",
+      "category": "changelog"
+    },
+    {
+      "title": "February 23, 2026",
+      "url": "https://docs.bland.ai/changelog/02_23_2026.md",
+      "relpath": "changelog/02_23_2026.md",
+      "category": "changelog"
+    },
+    {
+      "title": "May 2, 2025",
+      "url": "https://docs.bland.ai/changelog/05_02_2025.md",
+      "relpath": "changelog/05_02_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "May 12, 2025",
+      "url": "https://docs.bland.ai/changelog/05_12_2025.md",
+      "relpath": "changelog/05_12_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "May 19, 2025",
+      "url": "https://docs.bland.ai/changelog/05_19_2025.md",
+      "relpath": "changelog/05_19_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "May 26, 2025",
+      "url": "https://docs.bland.ai/changelog/05_26_2025.md",
+      "relpath": "changelog/05_26_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "June 2, 2025",
+      "url": "https://docs.bland.ai/changelog/06_02_2025.md",
+      "relpath": "changelog/06_02_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "June 9, 2025",
+      "url": "https://docs.bland.ai/changelog/06_09_2025.md",
+      "relpath": "changelog/06_09_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "June 16, 2025",
+      "url": "https://docs.bland.ai/changelog/06_16_2025.md",
+      "relpath": "changelog/06_16_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "June 23, 2025",
+      "url": "https://docs.bland.ai/changelog/06_23_2025.md",
+      "relpath": "changelog/06_23_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "June 30, 2025",
+      "url": "https://docs.bland.ai/changelog/06_30_2025.md",
+      "relpath": "changelog/06_30_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "July 7, 2025",
+      "url": "https://docs.bland.ai/changelog/07_07_2025.md",
+      "relpath": "changelog/07_07_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "July 14, 2025",
+      "url": "https://docs.bland.ai/changelog/07_14_2025.md",
+      "relpath": "changelog/07_14_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "July 21, 2025",
+      "url": "https://docs.bland.ai/changelog/07_21_2025.md",
+      "relpath": "changelog/07_21_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "July 28, 2025",
+      "url": "https://docs.bland.ai/changelog/07_28_2025.md",
+      "relpath": "changelog/07_28_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "August 4, 2025",
+      "url": "https://docs.bland.ai/changelog/08_04_2025.md",
+      "relpath": "changelog/08_04_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "August 11, 2025",
+      "url": "https://docs.bland.ai/changelog/08_11_2025.md",
+      "relpath": "changelog/08_11_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "August 18, 2025",
+      "url": "https://docs.bland.ai/changelog/08_18_2025.md",
+      "relpath": "changelog/08_18_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "September 2, 2025",
+      "url": "https://docs.bland.ai/changelog/09_02_2025.md",
+      "relpath": "changelog/09_02_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "September 8, 2025",
+      "url": "https://docs.bland.ai/changelog/09_08_2025.md",
+      "relpath": "changelog/09_08_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "September 15, 2025",
+      "url": "https://docs.bland.ai/changelog/09_15_2025.md",
+      "relpath": "changelog/09_15_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "September 22, 2025",
+      "url": "https://docs.bland.ai/changelog/09_22_2025.md",
+      "relpath": "changelog/09_22_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "September 29, 2025",
+      "url": "https://docs.bland.ai/changelog/09_29_2025.md",
+      "relpath": "changelog/09_29_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "October 6, 2025",
+      "url": "https://docs.bland.ai/changelog/10_06_2025.md",
+      "relpath": "changelog/10_06_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "October 13, 2025",
+      "url": "https://docs.bland.ai/changelog/10_13_2025.md",
+      "relpath": "changelog/10_13_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "October 20, 2025",
+      "url": "https://docs.bland.ai/changelog/10_20_2025.md",
+      "relpath": "changelog/10_20_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "October 27, 2025",
+      "url": "https://docs.bland.ai/changelog/10_27_2025.md",
+      "relpath": "changelog/10_27_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "November 3, 2025",
+      "url": "https://docs.bland.ai/changelog/11_03_2025.md",
+      "relpath": "changelog/11_03_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "November 10, 2024",
+      "url": "https://docs.bland.ai/changelog/11_10_2024.md",
+      "relpath": "changelog/11_10_2024.md",
+      "category": "changelog"
+    },
+    {
+      "title": "November 17, 2025",
+      "url": "https://docs.bland.ai/changelog/11_17_2025.md",
+      "relpath": "changelog/11_17_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "November 24, 2025",
+      "url": "https://docs.bland.ai/changelog/11_24_2025.md",
+      "relpath": "changelog/11_24_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "December 1, 2025",
+      "url": "https://docs.bland.ai/changelog/12_01_2025.md",
+      "relpath": "changelog/12_01_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "December 8, 2025",
+      "url": "https://docs.bland.ai/changelog/12_08_2025.md",
+      "relpath": "changelog/12_08_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "December 15, 2025",
+      "url": "https://docs.bland.ai/changelog/12_15_2025.md",
+      "relpath": "changelog/12_15_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "December 22, 2025",
+      "url": "https://docs.bland.ai/changelog/12_22_2025.md",
+      "relpath": "changelog/12_22_2025.md",
+      "category": "changelog"
+    },
+    {
+      "title": "SIP Integration",
+      "url": "https://docs.bland.ai/enterprise-features/SIP-integration.md",
+      "relpath": "enterprise-features/SIP-integration.md",
+      "category": "enterprise-features"
+    },
+    {
+      "title": "SSO Support",
+      "url": "https://docs.bland.ai/enterprise-features/SSO.md",
+      "relpath": "enterprise-features/SSO.md",
+      "category": "enterprise-features"
+    },
+    {
+      "title": "Citations",
+      "url": "https://docs.bland.ai/enterprise-features/citations.md",
+      "relpath": "enterprise-features/citations.md",
+      "category": "enterprise-features"
+    },
+    {
+      "title": "Custom Code Node",
+      "url": "https://docs.bland.ai/enterprise-features/custom-code-node.md",
+      "relpath": "enterprise-features/custom-code-node.md",
+      "category": "enterprise-features"
+    },
+    {
+      "title": "Custom Dialing",
+      "url": "https://docs.bland.ai/enterprise-features/custom-dialing.md",
+      "relpath": "enterprise-features/custom-dialing.md",
+      "category": "enterprise-features"
+    },
+    {
+      "title": "Infrastructure & Releases",
+      "url": "https://docs.bland.ai/enterprise-features/infrastructure-and-releases.md",
+      "relpath": "enterprise-features/infrastructure-and-releases.md",
+      "category": "enterprise-features"
+    },
+    {
+      "title": "JWT Signature Configuration",
+      "url": "https://docs.bland.ai/enterprise-features/jwt-authentication.md",
+      "relpath": "enterprise-features/jwt-authentication.md",
+      "category": "enterprise-features"
+    },
+    {
+      "title": "Scheduling Node",
+      "url": "https://docs.bland.ai/enterprise-features/scheduling-node.md",
+      "relpath": "enterprise-features/scheduling-node.md",
+      "category": "enterprise-features"
+    },
+    {
+      "title": "Twilio Studio Flow Integration",
+      "url": "https://docs.bland.ai/enterprise-features/studio-flow-integration.md",
+      "relpath": "enterprise-features/studio-flow-integration.md",
+      "category": "enterprise-features"
+    },
+    {
+      "title": "Billing & Plans",
+      "url": "https://docs.bland.ai/platform/billing.md",
+      "relpath": "platform/billing.md",
+      "category": "platform"
+    },
+    {
+      "title": "Batch Calls",
+      "url": "https://docs.bland.ai/tutorials/batch-calls.md",
+      "relpath": "tutorials/batch-calls.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Blocked Numbers",
+      "url": "https://docs.bland.ai/tutorials/blocked-numbers.md",
+      "relpath": "tutorials/blocked-numbers.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "BTTS v2 Voice Cloning",
+      "url": "https://docs.bland.ai/tutorials/btts.md",
+      "relpath": "tutorials/btts.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Web Chat Widget",
+      "url": "https://docs.bland.ai/tutorials/chat-widget.md",
+      "relpath": "tutorials/chat-widget.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Custom Twilio Integration",
+      "url": "https://docs.bland.ai/tutorials/custom-twilio.md",
+      "relpath": "tutorials/custom-twilio.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Guard Rails",
+      "url": "https://docs.bland.ai/tutorials/guard-rails.md",
+      "relpath": "tutorials/guard-rails.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Memory",
+      "url": "https://docs.bland.ai/tutorials/memories.md",
+      "relpath": "tutorials/memories.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Conversational Pathways",
+      "url": "https://docs.bland.ai/tutorials/pathways.md",
+      "relpath": "tutorials/pathways.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Personas",
+      "url": "https://docs.bland.ai/tutorials/personas.md",
+      "relpath": "tutorials/personas.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Post Call Webhooks",
+      "url": "https://docs.bland.ai/tutorials/post-call-webhooks.md",
+      "relpath": "tutorials/post-call-webhooks.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Secrets",
+      "url": "https://docs.bland.ai/tutorials/secrets.md",
+      "relpath": "tutorials/secrets.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Messaging",
+      "url": "https://docs.bland.ai/tutorials/sms.md",
+      "relpath": "tutorials/sms.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Standards",
+      "url": "https://docs.bland.ai/tutorials/standards.md",
+      "relpath": "tutorials/standards.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Custom Tools (Legacy)",
+      "url": "https://docs.bland.ai/tutorials/tools.md",
+      "relpath": "tutorials/tools.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Tools: Integration Tools",
+      "url": "https://docs.bland.ai/tutorials/v2-tools-built-in.md",
+      "relpath": "tutorials/v2-tools-built-in.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Tools: Custom API Integration",
+      "url": "https://docs.bland.ai/tutorials/v2-tools-custom-api.md",
+      "relpath": "tutorials/v2-tools-custom-api.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Tools",
+      "url": "https://docs.bland.ai/tutorials/v2-tools.md",
+      "relpath": "tutorials/v2-tools.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Warm Transfer",
+      "url": "https://docs.bland.ai/tutorials/warm-transfer.md",
+      "relpath": "tutorials/warm-transfer.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Webhook Signing",
+      "url": "https://docs.bland.ai/tutorials/webhook-signing.md",
+      "relpath": "tutorials/webhook-signing.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Webhooks",
+      "url": "https://docs.bland.ai/tutorials/webhooks.md",
+      "relpath": "tutorials/webhooks.md",
+      "category": "tutorials"
+    },
+    {
+      "title": "Welcome to Bland",
+      "url": "https://docs.bland.ai/welcome-to-bland.md",
+      "relpath": "welcome-to-bland.md",
+      "category": "root"
+    }
+  ],
+  "failures": []
+}

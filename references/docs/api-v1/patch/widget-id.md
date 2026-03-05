@@ -1,0 +1,98 @@
+> ## Documentation Index
+> Fetch the complete documentation index at: https://docs.bland.ai/llms.txt
+> Use this file to discover all available pages before exploring further.
+
+# Update Widget
+
+> Updates an existing widget. All fields in the request body are optional.
+
+### Headers
+
+<ParamField header="authorization" type="string" required>
+  Your API key for authentication.
+</ParamField>
+
+### Path Parameters
+
+<ParamField path="id" type="string" required>
+  UUID of the widget to update.
+</ParamField>
+
+### Body
+
+<ParamField body="pathway_id" type="string">
+  New pathway UUID to associate with the widget. Must be defined if `agent_prompt` is null.
+</ParamField>
+
+<ParamField body="agent_prompt" type="string">
+  New pathway UUID to associate with the widget. Must be defined if `pathway_id` is null.
+</ParamField>
+
+<ParamField body="allowed_domains" type="string[]">
+  New array of allowed domains where the widget can be embedded.
+</ParamField>
+
+<ParamField body="messages_per_minute" type="number">
+  New rate limit for messages (minimum: 0).
+</ParamField>
+
+<ParamField body="config" type="any">
+  New widget configuration object (flexible JSON). Supports `timeoutSeconds` to configure conversation timeout (default: 86400 seconds / 24 hours).
+</ParamField>
+
+<ParamField body="agent_id" type="string">
+  New agent UUID to associate with the widget.
+</ParamField>
+
+<ParamField body="webhook_url" type="string">
+  New URL to receive post-conversation webhook payloads when conversations end. See [Post-Conversation Webhooks](/tutorials/chat-widget#post-conversation-webhooks) for payload details.
+</ParamField>
+
+### Response
+
+<ResponseField name="status" type="number">
+  HTTP status code (200 for success).
+</ResponseField>
+
+<ResponseField name="data" type="object">
+  The updated widget object containing:
+
+  * `id` (string): Widget UUID
+  * `pathway_id` (string): Associated pathway UUID
+  * `agent_id` (string | null): Associated agent UUID or null
+  * `allowed_domains` (string\[]): Array of allowed domains
+  * `messages_per_minute` (number): Rate limit for messages
+  * `config` (object): Widget configuration object
+  * `webhook_url` (string | null): Post-conversation webhook URL or null
+  * `created_at` (string): ISO timestamp
+  * `updated_at` (string): Updated ISO timestamp
+</ResponseField>
+
+<ResponseField name="errors" type="null">
+  Always null on successful response.
+</ResponseField>
+
+<ResponseExample>
+  ```json Response theme={null}
+  {
+    "status": 200,
+    "data": {
+      "id": "550e8400-e29b-41d4-a716-446655440000",
+      "pathway_id": "a0f0d4ed-f5f5-4f16-b3f9-22166594d7a7",
+      "agent_id": "46f37229-7d12-44be-b343-6e68274cfbea",
+      "allowed_domains": ["newdomain.com", "anotherdomain.com"],
+      "messages_per_minute": 15,
+      "config": {
+        "theme": "dark",
+        "position": "bottom-left",
+        "greeting": "Hi there! What can I do for you?",
+        "timeoutSeconds": 7200
+      },
+      "webhook_url": "https://example.com/conversation-webhook",
+      "created_at": "2024-01-15T10:30:00Z",
+      "updated_at": "2024-01-15T14:22:30Z"
+    },
+    "errors": null
+  }
+  ```
+</ResponseExample>
